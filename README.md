@@ -28,6 +28,7 @@ Extract the package and open `index.html` in Edge or Chrome.
 
 ## Safety and privacy
 
-The app does not fetch live weather, traffic, security, position, or ECDIS information. Dropdown wording is a draft aid only. Verify each order against current approved ship information and procedures; Master review and approval are required before issue. Do not publish real night orders, vessel security details, or other sensitive information in a public repository.
+The app saves current form entries in this browser and provides named saved input sets in a dropdown that can be loaded or deleted. These entries stay local to this browser/device. The app does not fetch live weather, traffic, security, position, or ECDIS information. Dropdown wording is a draft aid only. Verify each order against current approved ship information and procedures; Master review and approval are required before issue. Do not publish real night orders, vessel security details, or other sensitive information in a public repository.
 
 GitHub Pages publishing guide: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
